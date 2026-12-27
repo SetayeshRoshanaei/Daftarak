@@ -1,3 +1,4 @@
+
 {% load static %}
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
@@ -11,58 +12,120 @@
   <main class="container">
     <header>
       <h1>دفترک | مدیریت وظایف</h1>
-      <p>اسپرینت دوم: ثبت، مشاهده، ویرایش، تغییر وضعیت و حذف وظایف</p>
+      <p>ثبت، مشاهده، ویرایش، اولویت‌بندی، تغییر وضعیت و حذف وظایف</p>
     </header>
 
     <section class="panel" aria-labelledby="add-title">
       <h2 id="add-title">افزودن وظیفه جدید</h2>
+
       <form method="post" novalidate>
         {% csrf_token %}
+
         <div class="field">
-          <label for="{{ form.title.id_for_label }}">عنوان وظیفه <span aria-label="الزامی">*</span></label>
+          <label for="{{ form.title.id_for_label }}">
+            عنوان وظیفه <span aria-label="الزامی">*</span>
+          </label>
           {{ form.title }}
-          {% for error in form.title.errors %}<p class="error">{{ error }}</p>{% endfor %}
+          {% for error in form.title.errors %}
+            <p class="error">{{ error }}</p>
+          {% endfor %}
         </div>
+
         <div class="field">
-          <label for="{{ form.description.id_for_label }}">توضیحات (اختیاری، حداکثر ۵۰۰ کاراکتر)</label>
+          <label for="{{ form.description.id_for_label }}">
+            توضیحات (اختیاری، حداکثر ۵۰۰ کاراکتر)
+          </label>
           {{ form.description }}
-          {% for error in form.description.errors %}<p class="error">{{ error }}</p>{% endfor %}
+          {% for error in form.description.errors %}
+            <p class="error">{{ error }}</p>
+          {% endfor %}
         </div>
-        {% for error in form.non_field_errors %}<p class="error">{{ error }}</p>{% endfor %}
+
+        <!-- Phase 3: Task priority selection -->
+        <div class="field">
+          <label for="{{ form.priority.id_for_label }}">
+            اولویت وظیفه
+          </label>
+          {{ form.priority }}
+          {% for error in form.priority.errors %}
+            <p class="error">{{ error }}</p>
+          {% endfor %}
+        </div>
+
+        {% for error in form.non_field_errors %}
+          <p class="error">{{ error }}</p>
+        {% endfor %}
+
         <button type="submit">ثبت وظیفه</button>
       </form>
     </section>
 
     <section class="panel" aria-labelledby="list-title">
       <h2 id="list-title">فهرست وظایف</h2>
+
       {% if tasks %}
         <ul class="task-list">
           {% for task in tasks %}
             <li class="task">
+
               <div class="task-head">
                 <strong>{{ task.title }}</strong>
-                <span class="status {% if task.status == 'done' %}status-done{% endif %}">{{ task.get_status_display }}</span>
+
+                <span class="status {% if task.status == 'done' %}status-done{% endif %}">
+                  {{ task.get_status_display }}
+                </span>
               </div>
-              {% if task.description %}<p class="description">{{ task.description|linebreaksbr }}</p>{% endif %}
-              <p class="details">شناسه: {{ task.id }} <span aria-hidden="true">·</span> زمان ایجاد: {{ task.created_at|date:"Y/m/d H:i" }}</p>
+
+              {% if task.description %}
+                <p class="description">
+                  {{ task.description|linebreaksbr }}
+                </p>
+              {% endif %}
+
+              <!-- Phase 3: Display task priority -->
+              <p class="details">
+                اولویت:
+                <strong>{{ task.get_priority_display }}</strong>
+              </p>
+
+              <p class="details">
+                شناسه: {{ task.id }}
+                <span aria-hidden="true">·</span>
+                زمان ایجاد: {{ task.created_at|date:"Y/m/d H:i" }}
+              </p>
+
               <div class="task-actions">
-                <a class="action-link" href="{% url 'edit_task' task.pk %}">ویرایش</a>
+
+                <a class="action-link" href="{% url 'edit_task' task.pk %}">
+                  ویرایش
+                </a>
+
                 <form method="post" action="{% url 'toggle_task' task.pk %}">
                   {% csrf_token %}
                   <button type="submit" class="button-muted">
-                    {% if task.status == 'pending' %}علامت‌گذاری انجام‌شده{% else %}بازگردانی به انجام‌نشده{% endif %}
+                    {% if task.status == 'pending' %}
+                      علامت‌گذاری انجام‌شده
+                    {% else %}
+                      بازگردانی به انجام‌نشده
+                    {% endif %}
                   </button>
                 </form>
+
                 <form method="post" action="{% url 'delete_task' task.pk %}">
                   {% csrf_token %}
-                  <button type="submit" class="button-danger">حذف</button>
+                  <button type="submit" class="button-danger">
+                    حذف
+                  </button>
                 </form>
+
               </div>
             </li>
           {% endfor %}
         </ul>
       {% else %}
-        <p class="empty">هنوز وظیفه‌ای ثبت نشده است.</p>
+        <p class="empty">
+          هنوز وظیفه‌ای ثبت نشده است.
+        </p>
       {% endif %}
     </section>
   </main>
