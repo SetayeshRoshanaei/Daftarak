@@ -1,0 +1,5 @@
+command: /opt/pyvenv/bin/python manage.py makemigrations --check --dry-run
+exit_code: 0
+
+No changes detected
+

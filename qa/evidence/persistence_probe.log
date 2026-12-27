@@ -1,0 +1,10 @@
+command: /opt/pyvenv/bin/python qa/persistence_probe.py
+exit_code: 0
+
+INSERTED 1 pending
+EDITED_AND_TOGGLED 1 done
+READ_AFTER_NEW_PROCESS 1 edited done
+DELETED
+DELETE_CONFIRMED_IN_NEW_PROCESS
+PERSISTENCE_PROBE: PASS (5 independent processes, isolated SQLite DB)
+

@@ -1,0 +1,370 @@
+{
+  "executed_at_utc": "2026-12-08T15:27:48+00:00",
+  "python_version": "3.13.5",
+  "suite_count": 59,
+  "quality_phase_case_count": 28,
+  "quality_phase_passed": 28,
+  "full_suite_passed": 59,
+  "result_codes": {
+    "django_tests": 0,
+    "django_check": 0,
+    "migrations_check": 0,
+    "persistence_probe": 0
+  },
+  "cases": [
+    {
+      "id": "TC-01",
+      "test": "test_TC01_create_valid_title_description_EP_positive",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC01_create_valid_title_description_EP_positive",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-02",
+      "test": "test_TC02_create_without_optional_description_EP_positive",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC02_create_without_optional_description_EP_positive",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-03",
+      "test": "test_TC03_list_shows_saved_tasks_positive",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC03_list_shows_saved_tasks_positive",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-04",
+      "test": "test_TC04_empty_list_positive",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC04_empty_list_positive",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-05",
+      "test": "test_TC05_edit_title_description_positive",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC05_edit_title_description_positive",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-06",
+      "test": "test_TC06_edit_can_clear_description_positive",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC06_edit_can_clear_description_positive",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-07",
+      "test": "test_TC07_toggle_pending_to_done_positive",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC07_toggle_pending_to_done_positive",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-08",
+      "test": "test_TC08_toggle_done_to_pending_positive",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC08_toggle_done_to_pending_positive",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-09",
+      "test": "test_TC09_delete_existing_task_positive",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC09_delete_existing_task_positive",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-10",
+      "test": "test_TC10_create_blank_title_EP_negative",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC10_create_blank_title_EP_negative",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-11",
+      "test": "test_TC11_create_only_symbols_EP_negative",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC11_create_only_symbols_EP_negative",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-12",
+      "test": "test_TC12_edit_invalid_title_EP_negative",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC12_edit_invalid_title_EP_negative",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-13",
+      "test": "test_TC13_title_exactly_200_BVA_positive",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC13_title_exactly_200_BVA_positive",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-14",
+      "test": "test_TC14_title_201_BVA_negative",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC14_title_201_BVA_negative",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-15",
+      "test": "test_TC15_description_500_BVA_positive",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC15_description_500_BVA_positive",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-16",
+      "test": "test_TC16_description_501_BVA_negative",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC16_description_501_BVA_negative",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-17",
+      "test": "test_TC17_edit_description_500_BVA_positive",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC17_edit_description_500_BVA_positive",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-18",
+      "test": "test_TC18_edit_description_501_BVA_negative_atomic",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC18_edit_description_501_BVA_negative_atomic",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-19",
+      "test": "test_TC19_edit_unknown_task_negative_404",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC19_edit_unknown_task_negative_404",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-20",
+      "test": "test_TC20_toggle_unknown_task_negative_404",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC20_toggle_unknown_task_negative_404",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-21",
+      "test": "test_TC21_delete_unknown_task_negative_404",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC21_delete_unknown_task_negative_404",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-22",
+      "test": "test_TC22_get_disallowed_on_delete_and_toggle_negative_405",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC22_get_disallowed_on_delete_and_toggle_negative_405",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-23",
+      "test": "test_TC23_csrf_missing_on_write_negative_403",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC23_csrf_missing_on_write_negative_403",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-24",
+      "test": "test_TC24_csrf_protected_write_with_token_positive",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC24_csrf_protected_write_with_token_positive",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-25",
+      "test": "test_TC25_html_in_title_is_escaped_security_positive",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC25_html_in_title_is_escaped_security_positive",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-26",
+      "test": "test_TC26_unique_id_timestamp_initial_status_positive",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC26_unique_id_timestamp_initial_status_positive",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-27",
+      "test": "test_TC27_unsupported_put_create_negative_405_bugfix",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC27_unsupported_put_create_negative_405_bugfix",
+      "status": "PASS"
+    },
+    {
+      "id": "TC-28",
+      "test": "test_TC28_unsupported_put_edit_negative_405_bugfix",
+      "suite": "Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC28_unsupported_put_edit_negative_405_bugfix",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_edit_accepts_exactly_500_characters",
+      "suite": "Todolist.tests.DescriptionLengthValidationTests.test_edit_accepts_exactly_500_characters",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_edit_rejects_501_and_keeps_old_data",
+      "suite": "Todolist.tests.DescriptionLengthValidationTests.test_edit_rejects_501_and_keeps_old_data",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_form_widget_has_html_maxlength_and_backend_maximum",
+      "suite": "Todolist.tests.DescriptionLengthValidationTests.test_form_widget_has_html_maxlength_and_backend_maximum",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_model_full_clean_rejects_overlength_description",
+      "suite": "Todolist.tests.DescriptionLengthValidationTests.test_model_full_clean_rejects_overlength_description",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_new_task_accepts_exactly_500_characters",
+      "suite": "Todolist.tests.DescriptionLengthValidationTests.test_new_task_accepts_exactly_500_characters",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_new_task_rejects_501_characters",
+      "suite": "Todolist.tests.DescriptionLengthValidationTests.test_new_task_rejects_501_characters",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_optional_description_still_works",
+      "suite": "Todolist.tests.DescriptionLengthValidationTests.test_optional_description_still_works",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_bad_create_titles",
+      "suite": "Todolist.tests.TodoSprintOneRegressionTests.test_bad_create_titles",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_create_normalizes_whitespace",
+      "suite": "Todolist.tests.TodoSprintOneRegressionTests.test_create_normalizes_whitespace",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_create_title_and_optional_description",
+      "suite": "Todolist.tests.TodoSprintOneRegressionTests.test_create_title_and_optional_description",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_escapes_html_in_title",
+      "suite": "Todolist.tests.TodoSprintOneRegressionTests.test_escapes_html_in_title",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_initial_status_not_accepted_from_new_task_post",
+      "suite": "Todolist.tests.TodoSprintOneRegressionTests.test_initial_status_not_accepted_from_new_task_post",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_list_has_task_data",
+      "suite": "Todolist.tests.TodoSprintOneRegressionTests.test_list_has_task_data",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_list_is_public_and_initially_empty",
+      "suite": "Todolist.tests.TodoSprintOneRegressionTests.test_list_is_public_and_initially_empty",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_optional_description",
+      "suite": "Todolist.tests.TodoSprintOneRegressionTests.test_optional_description",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_actions_include_csrf_tokens",
+      "suite": "Todolist.tests.TodoSprintTwoTests.test_actions_include_csrf_tokens",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_csrf_is_enforced_on_mutation",
+      "suite": "Todolist.tests.TodoSprintTwoTests.test_csrf_is_enforced_on_mutation",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_delete_get_disallowed",
+      "suite": "Todolist.tests.TodoSprintTwoTests.test_delete_get_disallowed",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_delete_post",
+      "suite": "Todolist.tests.TodoSprintTwoTests.test_delete_post",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_edit_description_can_be_cleared",
+      "suite": "Todolist.tests.TodoSprintTwoTests.test_edit_description_can_be_cleared",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_edit_does_not_change_status_or_created_at",
+      "suite": "Todolist.tests.TodoSprintTwoTests.test_edit_does_not_change_status_or_created_at",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_edit_form_populated",
+      "suite": "Todolist.tests.TodoSprintTwoTests.test_edit_form_populated",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_edit_normalizes_title",
+      "suite": "Todolist.tests.TodoSprintTwoTests.test_edit_normalizes_title",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_edit_rejects_invalid_titles_without_mutation",
+      "suite": "Todolist.tests.TodoSprintTwoTests.test_edit_rejects_invalid_titles_without_mutation",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_edit_updates_title_and_description",
+      "suite": "Todolist.tests.TodoSprintTwoTests.test_edit_updates_title_and_description",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_nonexistent_task_edit_toggle_delete_return_404",
+      "suite": "Todolist.tests.TodoSprintTwoTests.test_nonexistent_task_edit_toggle_delete_return_404",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_other_tasks_unchanged",
+      "suite": "Todolist.tests.TodoSprintTwoTests.test_other_tasks_unchanged",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_persisted_updates_are_read_in_another_query",
+      "suite": "Todolist.tests.TodoSprintTwoTests.test_persisted_updates_are_read_in_another_query",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_toggle_back_from_done_to_pending",
+      "suite": "Todolist.tests.TodoSprintTwoTests.test_toggle_back_from_done_to_pending",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_toggle_from_pending_to_done",
+      "suite": "Todolist.tests.TodoSprintTwoTests.test_toggle_from_pending_to_done",
+      "status": "PASS"
+    },
+    {
+      "id": null,
+      "test": "test_toggle_get_disallowed",
+      "suite": "Todolist.tests.TodoSprintTwoTests.test_toggle_get_disallowed",
+      "status": "PASS"
+    }
+  ]
+}

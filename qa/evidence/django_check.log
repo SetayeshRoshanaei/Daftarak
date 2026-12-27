@@ -1,0 +1,5 @@
+command: /opt/pyvenv/bin/python manage.py check
+exit_code: 0
+
+System check identified no issues (0 silenced).
+

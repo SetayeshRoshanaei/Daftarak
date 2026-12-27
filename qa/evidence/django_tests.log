@@ -1,0 +1,82 @@
+command: /opt/pyvenv/bin/python manage.py test --verbosity 2
+exit_code: 0
+
+Found 59 test(s).
+Operations to perform:
+  Synchronize unmigrated apps: staticfiles
+  Apply all migrations: Todolist
+Synchronizing apps without migrations:
+  Creating tables...
+    Running deferred SQL...
+Running migrations:
+  Applying Todolist.0001_initial... OK
+  Applying Todolist.0002_allow_done_status... OK
+  Applying Todolist.0003_limit_description_to_500... OK
+System check identified no issues (0 silenced).
+
+Creating test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...
+test_TC01_create_valid_title_description_EP_positive (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC01_create_valid_title_description_EP_positive) ... ok
+test_TC02_create_without_optional_description_EP_positive (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC02_create_without_optional_description_EP_positive) ... ok
+test_TC03_list_shows_saved_tasks_positive (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC03_list_shows_saved_tasks_positive) ... ok
+test_TC04_empty_list_positive (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC04_empty_list_positive) ... ok
+test_TC05_edit_title_description_positive (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC05_edit_title_description_positive) ... ok
+test_TC06_edit_can_clear_description_positive (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC06_edit_can_clear_description_positive) ... ok
+test_TC07_toggle_pending_to_done_positive (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC07_toggle_pending_to_done_positive) ... ok
+test_TC08_toggle_done_to_pending_positive (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC08_toggle_done_to_pending_positive) ... ok
+test_TC09_delete_existing_task_positive (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC09_delete_existing_task_positive) ... ok
+test_TC10_create_blank_title_EP_negative (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC10_create_blank_title_EP_negative) ... ok
+test_TC11_create_only_symbols_EP_negative (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC11_create_only_symbols_EP_negative) ... ok
+test_TC12_edit_invalid_title_EP_negative (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC12_edit_invalid_title_EP_negative) ... ok
+test_TC13_title_exactly_200_BVA_positive (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC13_title_exactly_200_BVA_positive) ... ok
+test_TC14_title_201_BVA_negative (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC14_title_201_BVA_negative) ... ok
+test_TC15_description_500_BVA_positive (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC15_description_500_BVA_positive) ... ok
+test_TC16_description_501_BVA_negative (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC16_description_501_BVA_negative) ... ok
+test_TC17_edit_description_500_BVA_positive (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC17_edit_description_500_BVA_positive) ... ok
+test_TC18_edit_description_501_BVA_negative_atomic (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC18_edit_description_501_BVA_negative_atomic) ... ok
+test_TC19_edit_unknown_task_negative_404 (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC19_edit_unknown_task_negative_404) ... ok
+test_TC20_toggle_unknown_task_negative_404 (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC20_toggle_unknown_task_negative_404) ... ok
+test_TC21_delete_unknown_task_negative_404 (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC21_delete_unknown_task_negative_404) ... ok
+test_TC22_get_disallowed_on_delete_and_toggle_negative_405 (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC22_get_disallowed_on_delete_and_toggle_negative_405) ... ok
+test_TC23_csrf_missing_on_write_negative_403 (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC23_csrf_missing_on_write_negative_403) ... ok
+test_TC24_csrf_protected_write_with_token_positive (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC24_csrf_protected_write_with_token_positive) ... ok
+test_TC25_html_in_title_is_escaped_security_positive (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC25_html_in_title_is_escaped_security_positive) ... ok
+test_TC26_unique_id_timestamp_initial_status_positive (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC26_unique_id_timestamp_initial_status_positive) ... ok
+test_TC27_unsupported_put_create_negative_405_bugfix (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC27_unsupported_put_create_negative_405_bugfix) ... ok
+test_TC28_unsupported_put_edit_negative_405_bugfix (Todolist.test_quality_phase.PhaseTwoAcceptanceCases.test_TC28_unsupported_put_edit_negative_405_bugfix) ... ok
+test_edit_accepts_exactly_500_characters (Todolist.tests.DescriptionLengthValidationTests.test_edit_accepts_exactly_500_characters) ... ok
+test_edit_rejects_501_and_keeps_old_data (Todolist.tests.DescriptionLengthValidationTests.test_edit_rejects_501_and_keeps_old_data) ... ok
+test_form_widget_has_html_maxlength_and_backend_maximum (Todolist.tests.DescriptionLengthValidationTests.test_form_widget_has_html_maxlength_and_backend_maximum) ... ok
+test_model_full_clean_rejects_overlength_description (Todolist.tests.DescriptionLengthValidationTests.test_model_full_clean_rejects_overlength_description) ... ok
+test_new_task_accepts_exactly_500_characters (Todolist.tests.DescriptionLengthValidationTests.test_new_task_accepts_exactly_500_characters) ... ok
+test_new_task_rejects_501_characters (Todolist.tests.DescriptionLengthValidationTests.test_new_task_rejects_501_characters) ... ok
+test_optional_description_still_works (Todolist.tests.DescriptionLengthValidationTests.test_optional_description_still_works) ... ok
+test_bad_create_titles (Todolist.tests.TodoSprintOneRegressionTests.test_bad_create_titles) ... ok
+test_create_normalizes_whitespace (Todolist.tests.TodoSprintOneRegressionTests.test_create_normalizes_whitespace) ... ok
+test_create_title_and_optional_description (Todolist.tests.TodoSprintOneRegressionTests.test_create_title_and_optional_description) ... ok
+test_escapes_html_in_title (Todolist.tests.TodoSprintOneRegressionTests.test_escapes_html_in_title) ... ok
+test_initial_status_not_accepted_from_new_task_post (Todolist.tests.TodoSprintOneRegressionTests.test_initial_status_not_accepted_from_new_task_post) ... ok
+test_list_has_task_data (Todolist.tests.TodoSprintOneRegressionTests.test_list_has_task_data) ... ok
+test_list_is_public_and_initially_empty (Todolist.tests.TodoSprintOneRegressionTests.test_list_is_public_and_initially_empty) ... ok
+test_optional_description (Todolist.tests.TodoSprintOneRegressionTests.test_optional_description) ... ok
+test_actions_include_csrf_tokens (Todolist.tests.TodoSprintTwoTests.test_actions_include_csrf_tokens) ... ok
+test_csrf_is_enforced_on_mutation (Todolist.tests.TodoSprintTwoTests.test_csrf_is_enforced_on_mutation) ... ok
+test_delete_get_disallowed (Todolist.tests.TodoSprintTwoTests.test_delete_get_disallowed) ... ok
+test_delete_post (Todolist.tests.TodoSprintTwoTests.test_delete_post) ... ok
+test_edit_description_can_be_cleared (Todolist.tests.TodoSprintTwoTests.test_edit_description_can_be_cleared) ... ok
+test_edit_does_not_change_status_or_created_at (Todolist.tests.TodoSprintTwoTests.test_edit_does_not_change_status_or_created_at) ... ok
+test_edit_form_populated (Todolist.tests.TodoSprintTwoTests.test_edit_form_populated) ... ok
+test_edit_normalizes_title (Todolist.tests.TodoSprintTwoTests.test_edit_normalizes_title) ... ok
+test_edit_rejects_invalid_titles_without_mutation (Todolist.tests.TodoSprintTwoTests.test_edit_rejects_invalid_titles_without_mutation) ... ok
+test_edit_updates_title_and_description (Todolist.tests.TodoSprintTwoTests.test_edit_updates_title_and_description) ... ok
+test_nonexistent_task_edit_toggle_delete_return_404 (Todolist.tests.TodoSprintTwoTests.test_nonexistent_task_edit_toggle_delete_return_404) ... ok
+test_other_tasks_unchanged (Todolist.tests.TodoSprintTwoTests.test_other_tasks_unchanged) ... ok
+test_persisted_updates_are_read_in_another_query (Todolist.tests.TodoSprintTwoTests.test_persisted_updates_are_read_in_another_query) ... ok
+test_toggle_back_from_done_to_pending (Todolist.tests.TodoSprintTwoTests.test_toggle_back_from_done_to_pending) ... ok
+test_toggle_from_pending_to_done (Todolist.tests.TodoSprintTwoTests.test_toggle_from_pending_to_done) ... ok
+test_toggle_get_disallowed (Todolist.tests.TodoSprintTwoTests.test_toggle_get_disallowed) ... ok
+
+----------------------------------------------------------------------
+Ran 59 tests in 0.142s
+
+OK
+Destroying test database for alias 'default' ('file:memorydb_default?mode=memory&cache=shared')...

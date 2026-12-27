@@ -1,0 +1,10 @@
+BUG-01 — baseline reproduction before Phase 2 code-review fix
+Date: 2026-12-08
+Baseline source: Daftarak_Sprint2_Fixed_Source_Code.zip (prior sprint)
+Setup: Django 5.2.11; migrated isolated local SQLite DB; ALLOWED_HOSTS override ['testserver'].
+Client().put('/', data='oops', content_type='text/plain').status_code => 200
+Client().put('/tasks/<existing_pk>/edit/', data='oops', content_type='text/plain').status_code => 200
+Expected for unsupported PUT: 405 Method Not Allowed.
+Root cause: both views used a POST branch followed by a generic `else`, treating other methods as GET.
+Code fix: @require_http_methods(['GET', 'POST']) on both views.
+Regression: TC-27 and TC-28 confirm 405 and no DB mutation after fix.
